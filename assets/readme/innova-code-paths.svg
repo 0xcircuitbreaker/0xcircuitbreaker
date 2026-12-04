@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" aria-labelledby="title desc">
+  <title id="title">Innova — inside two protocol tests</title>
+  <desc id="desc">Independent research views. A moving aperture highlights FCMP output and tree-root inputs. On the right, two of three test keys send pulses toward an IDAG bootstrap checkpoint.</desc>
+  <defs>
+    <radialGradient id="field"><stop stop-color="#172821"/><stop offset="1" stop-color="#091410"/></radialGradient>
+    <pattern id="points" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#355046"/></pattern>
+  </defs>
+  <style>
+    text{font-family:monospace;fill:#dcebe3}.label{font-size:17px;font-weight:bold}.small{font-size:14px;fill:#afc7ba}
+    .aperture{transform-origin:148px 191px;animation:turn 10s linear infinite}
+    .vote{stroke:#ffcc8a;stroke-width:4;stroke-linecap:round;stroke-dasharray:8 110;animation:first 5s ease-in-out infinite}
+    .second{animation-name:second}.seal{animation:seal 5s ease-in-out infinite;transform-origin:775px 191px}
+    @keyframes turn{to{transform:rotate(360deg)}}
+    @keyframes first{0%,8%{stroke-dashoffset:9;opacity:0}12%{opacity:1}38%{stroke-dashoffset:-100;opacity:1}39%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes second{0%,26%{stroke-dashoffset:9;opacity:0}30%{opacity:1}56%{stroke-dashoffset:-100;opacity:1}57%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes seal{0%,56%{opacity:0;transform:scale(.88)}62%{opacity:1;transform:scale(1)}83%{opacity:.8;transform:scale(1.08)}100%{opacity:0;transform:scale(1.14)}}
+    @media(prefers-reduced-motion:reduce){.aperture,.vote,.seal{animation:none}.seal{opacity:.6}}
+  </style>
+  <rect width="960" height="332" rx="14" fill="url(#field)"/><rect width="960" height="332" rx="14" fill="url(#points)"/>
+  <text x="32" y="46" font-size="27" font-weight="bold">Innova protocol tests</text>
+  <path d="M32 65H928M480 85V301" stroke="#456052"/>
+  <text x="32" y="102" class="label">Shielded wallet</text><text x="507" y="102" class="label">IDAG finality bootstrap</text>
+  <g fill="none" stroke="#498e72"><circle cx="148" cy="191" r="64"/><circle cx="148" cy="191" r="50" stroke-dasharray="2 6"/>
+    <circle class="aperture" cx="148" cy="191" r="59" stroke="#7df3ba" stroke-width="5" stroke-dasharray="68 117"/>
+    <path d="M122 178h22l11 8h24m-57 17h22l11-8h24" stroke="#b9e9d1" stroke-width="3"/>
+    <path d="M205 165h32l12-12h18m-62 65h32l12 12h18"/>
+  </g>
+  <text x="275" y="158" class="small">Output</text><text x="275" y="235" class="small">Tree root</text>
+  <g fill="none" stroke="#9f815a" stroke-width="2">
+    <path d="M590 150L751 191M590 192H751"/><path d="M590 234L751 191" stroke-dasharray="3 6" stroke="#617365"/>
+    <path class="vote" pathLength="100" d="M590 150L751 191"/><path class="vote second" pathLength="100" d="M590 192H751"/>
+  </g>
+  <g class="small"><text x="507" y="155">Key 1</text><text x="507" y="197">Key 2</text><text x="507" y="239">Key 3</text></g>
+  <g fill="#ffc275"><circle cx="585" cy="150" r="5"/><circle cx="585" cy="192" r="5"/></g><circle cx="585" cy="234" r="5" fill="#091410" stroke="#7b9386"/>
+  <path d="M775 160l27 15v32l-27 15-27-15v-32z" fill="#322b20" stroke="#ffc275" stroke-width="2"/>
+  <path class="seal" d="M775 152l34 19v40l-34 19-34-19v-40z" fill="none" stroke="#ffdc99" stroke-width="2"/>
+  <text x="775" y="196" text-anchor="middle" font-size="15">2/3</text><text x="811" y="196" class="small">quorum</text>
+  <text x="32" y="293" class="small">FCMP proof input decoding</text><text x="507" y="293" class="small">Two-of-three test-key scenario</text>
+</svg>

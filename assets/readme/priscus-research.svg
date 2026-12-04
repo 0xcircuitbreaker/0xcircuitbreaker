@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+  <title id="title">Priscus Research — model architectures</title>
+  <desc id="desc">Four conceptual studies show dense blocks activating in sequence, sparse expert selection, repeated passes through a shared block, and diffusion states resolving from noise. A separate band identifies a fifth architecture under research.</desc>
+  <defs>
+    <linearGradient id="paper" x2="100%" y2="100%"><stop stop-color="#211c36"/><stop offset=".6" stop-color="#101624"/><stop offset="1" stop-color="#121023"/></linearGradient>
+    <linearGradient id="band"><stop stop-color="#28213a"/><stop offset="1" stop-color="#182136"/></linearGradient>
+  </defs>
+  <style>
+    text{font-family:monospace;fill:#ebe8f4}.heading{font:35px Georgia,serif}.label{font:23px Georgia,serif}.note{font-size:15px;fill:#c0bed0}
+    .block{animation:activate 3.6s ease-in-out infinite}.route{stroke-dasharray:8 94;animation:route 3.6s linear infinite}
+    .orbit{stroke-dasharray:14 86;animation:orbit 3.2s linear infinite}.grain{animation:settle 5s ease-in-out infinite}
+    @keyframes activate{0%,62%,100%{opacity:.48}28%{opacity:1}}
+    @keyframes route{from{stroke-dashoffset:8}to{stroke-dashoffset:-94}}
+    @keyframes orbit{to{stroke-dashoffset:-100}}
+    @keyframes settle{0%,10%{transform:translate(var(--dx),var(--dy));opacity:.52}65%,83%{transform:translate(0,0);opacity:1}100%{transform:translate(var(--dx),var(--dy));opacity:.52}}
+    @media(prefers-reduced-motion:reduce){.block,.route,.orbit,.grain{animation:none}}
+  </style>
+  <rect width="960" height="480" rx="16" fill="url(#paper)"/>
+  <text x="32" y="53" class="heading">Architecture research</text><text x="928" y="48" text-anchor="end" class="note">Priscus Research</text>
+  <path d="M32 77H928M480 93V381M32 235H928" fill="none" stroke="#464457"/>
+  <text x="35" y="115" class="label">Dense</text><text x="510" y="115" class="label">Sparse experts</text>
+  <path d="M64 166H423" stroke="#84759e" fill="none"/>
+  <g transform="translate(68 144)"><rect class="block" width="43" height="44" rx="5" fill="#ad9aee" style="animation-delay:0.0s"/><path d="M10 13h23M10 21h23M10 29h23" stroke="#302b49"/></g>
+  <g transform="translate(142 144)"><rect class="block" width="43" height="44" rx="5" fill="#ad9aee" style="animation-delay:0.28s"/><path d="M10 13h23M10 21h23M10 29h23" stroke="#302b49"/></g>
+  <g transform="translate(216 144)"><rect class="block" width="43" height="44" rx="5" fill="#ad9aee" style="animation-delay:0.56s"/><path d="M10 13h23M10 21h23M10 29h23" stroke="#302b49"/></g>
+  <g transform="translate(290 144)"><rect class="block" width="43" height="44" rx="5" fill="#ad9aee" style="animation-delay:0.8400000000000001s"/><path d="M10 13h23M10 21h23M10 29h23" stroke="#302b49"/></g>
+  <g transform="translate(364 144)"><rect class="block" width="43" height="44" rx="5" fill="#ad9aee" style="animation-delay:1.12s"/><path d="M10 13h23M10 21h23M10 29h23" stroke="#302b49"/></g>
+  <text class="note" x="35" y="216">Each token passes through every block.</text>
+  <g fill="none" stroke-linecap="round"><path d="M535 164H590L640 144H796M590 164H796M590 164L640 184H796" stroke="#536675"/>
+    <path class="route" pathLength="100" d="M535 164H590L640 144H796" stroke="#8bf1d4" stroke-width="3"/>
+    <path class="route" pathLength="100" d="M535 164H590L640 184H796" stroke="#8bf1d4" stroke-width="3"/>
+  </g>
+  <circle cx="535" cy="164" r="7" fill="#9ce6d9"/>
+  <g class="note"><text x="806" y="149">Expert A</text><text x="806" y="169" opacity=".55">Expert B</text><text x="806" y="189">Expert C</text></g>
+  <text class="note" x="510" y="216">A router selects experts for each token.</text>
+  <text x="35" y="274" class="label">Looped</text><text x="510" y="274" class="label">Diffusion</text>
+  <path id="loop-track" d="M202 313H326Q347 313 347 333Q347 351 326 351H143Q122 351 122 333Q122 313 143 313Z" fill="none" stroke="#6d6280" stroke-width="2"/>
+  <path class="orbit" pathLength="100" d="M202 313H326Q347 313 347 333Q347 351 326 351H143Q122 351 122 333Q122 313 143 313Z" fill="none" stroke="#edb4ef" stroke-width="4" stroke-linecap="round"/>
+  <rect x="173" y="296" width="125" height="30" rx="6" fill="#32283e" stroke="#c597ce"/><text x="235" y="316" text-anchor="middle" class="note">Shared block</text>
+  <text class="note" x="35" y="380">Repeat computation with shared weights.</text>
+  <circle class="grain" cx="569.3" cy="337.4" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="568.5" cy="329.4" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="568.5" cy="351.6" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="569.1" cy="320.0" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="571.4" cy="326.2" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="576.1" cy="327.5" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="573.8" cy="330.0" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="581.8" cy="339.1" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="582.2" cy="317.8" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="585.3" cy="334.7" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="592.8" cy="339.7" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="605.8" cy="324.1" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="591.9" cy="333.6" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="610.7" cy="317.5" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="611.4" cy="311.0" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="620.6" cy="330.4" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="620.7" cy="333.8" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="610.3" cy="316.8" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="625.3" cy="327.3" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:0.0px"/>
+  <circle class="grain" cx="620.2" cy="301.8" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="628.9" cy="302.1" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="633.8" cy="300.5" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="630.9" cy="322.2" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="625.9" cy="325.2" r="2.6" fill="#a3d6fa" style="--dx:-0.0px;--dy:-0.0px"/>
+  <circle class="grain" cx="685.0" cy="323.5" r="2.6" fill="#a3d6fa" style="--dx:0.0px;--dy:-2.7px"/>
+  <circle class="grain" cx="692.6" cy="336.0" r="2.6" fill="#a3d6fa" style="--dx:4.9px;--dy:7.6px"/>
+  <circle class="grain" cx="695.6" cy="326.8" r="2.6" fill="#a3d6fa" style="--dx:4.9px;--dy:-5.3px"/>
+  <circle class="grain" cx="688.7" cy="331.7" r="2.6" fill="#a3d6fa" style="--dx:-5.9px;--dy:-2.6px"/>
+  <circle class="grain" cx="692.7" cy="339.7" r="2.6" fill="#a3d6fa" style="--dx:-4.8px;--dy:4.3px"/>
+  <circle class="grain" cx="697.5" cy="329.6" r="2.6" fill="#a3d6fa" style="--dx:-3.0px;--dy:-7.7px"/>
+  <circle class="grain" cx="700.8" cy="335.1" r="2.6" fill="#a3d6fa" style="--dx:-2.7px;--dy:-2.0px"/>
+  <circle class="grain" cx="709.0" cy="335.6" r="2.6" fill="#a3d6fa" style="--dx:2.9px;--dy:-0.8px"/>
+  <circle class="grain" cx="707.1" cy="338.4" r="2.6" fill="#a3d6fa" style="--dx:-2.5px;--dy:3.7px"/>
+  <circle class="grain" cx="707.2" cy="327.4" r="2.6" fill="#a3d6fa" style="--dx:-5.7px;--dy:-6.0px"/>
+  <circle class="grain" cx="717.6" cy="335.2" r="2.6" fill="#a3d6fa" style="--dx:2.3px;--dy:5.2px"/>
+  <circle class="grain" cx="713.9" cy="319.2" r="2.6" fill="#a3d6fa" style="--dx:-5.0px;--dy:-9.0px"/>
+  <circle class="grain" cx="721.6" cy="327.5" r="2.6" fill="#a3d6fa" style="--dx:0.1px;--dy:3.3px"/>
+  <circle class="grain" cx="719.0" cy="320.4" r="2.6" fill="#a3d6fa" style="--dx:-6.0px;--dy:-1.3px"/>
+  <circle class="grain" cx="725.0" cy="311.1" r="2.6" fill="#a3d6fa" style="--dx:-2.8px;--dy:-8.6px"/>
+  <circle class="grain" cx="726.9" cy="312.9" r="2.6" fill="#a3d6fa" style="--dx:-4.1px;--dy:-4.5px"/>
+  <circle class="grain" cx="733.3" cy="308.2" r="2.6" fill="#a3d6fa" style="--dx:-0.4px;--dy:-8.1px"/>
+  <circle class="grain" cx="738.1" cy="322.3" r="2.6" fill="#a3d6fa" style="--dx:1.5px;--dy:7.9px"/>
+  <circle class="grain" cx="741.9" cy="306.9" r="2.6" fill="#a3d6fa" style="--dx:2.3px;--dy:-9.0px"/>
+  <circle class="grain" cx="744.5" cy="318.8" r="2.6" fill="#a3d6fa" style="--dx:1.9px;--dy:2.8px"/>
+  <circle class="grain" cx="740.2" cy="315.7" r="2.6" fill="#a3d6fa" style="--dx:-6.1px;--dy:-2.4px"/>
+  <circle class="grain" cx="750.7" cy="328.9" r="2.6" fill="#a3d6fa" style="--dx:1.9px;--dy:9.4px"/>
+  <circle class="grain" cx="756.9" cy="324.3" r="2.6" fill="#a3d6fa" style="--dx:5.4px;--dy:1.4px"/>
+  <circle class="grain" cx="756.0" cy="334.8" r="2.6" fill="#a3d6fa" style="--dx:1.1px;--dy:9.5px"/>
+  <circle class="grain" cx="804.6" cy="326.0" r="2.6" fill="#a3d6fa" style="--dx:-6.5px;--dy:0.3px"/>
+  <circle class="grain" cx="807.4" cy="329.6" r="2.6" fill="#a3d6fa" style="--dx:-9.9px;--dy:10.3px"/>
+  <circle class="grain" cx="811.3" cy="331.0" r="2.6" fill="#a3d6fa" style="--dx:3.5px;--dy:-10.9px"/>
+  <circle class="grain" cx="813.7" cy="334.1" r="2.6" fill="#a3d6fa" style="--dx:-6.8px;--dy:0.9px"/>
+  <circle class="grain" cx="817.5" cy="334.9" r="2.6" fill="#a3d6fa" style="--dx:5.7px;--dy:-13.7px"/>
+  <circle class="grain" cx="820.0" cy="336.8" r="2.6" fill="#a3d6fa" style="--dx:-4.0px;--dy:0.5px"/>
+  <circle class="grain" cx="822.9" cy="337.9" r="2.6" fill="#a3d6fa" style="--dx:-5.4px;--dy:14.5px"/>
+  <circle class="grain" cx="826.6" cy="337.5" r="2.6" fill="#a3d6fa" style="--dx:5.1px;--dy:17.1px"/>
+  <circle class="grain" cx="829.6" cy="335.4" r="2.6" fill="#a3d6fa" style="--dx:3.2px;--dy:6.8px"/>
+  <circle class="grain" cx="832.1" cy="333.0" r="2.6" fill="#a3d6fa" style="--dx:-4.8px;--dy:0.2px"/>
+  <circle class="grain" cx="835.3" cy="330.3" r="2.6" fill="#a3d6fa" style="--dx:-1.6px;--dy:-0.8px"/>
+  <circle class="grain" cx="837.8" cy="328.4" r="2.6" fill="#a3d6fa" style="--dx:-9.9px;--dy:13.1px"/>
+  <circle class="grain" cx="841.0" cy="324.4" r="2.6" fill="#a3d6fa" style="--dx:-7.8px;--dy:-1.6px"/>
+  <circle class="grain" cx="845.2" cy="321.7" r="2.6" fill="#a3d6fa" style="--dx:9.7px;--dy:0.5px"/>
+  <circle class="grain" cx="848.1" cy="318.5" r="2.6" fill="#a3d6fa" style="--dx:8.3px;--dy:-9.0px"/>
+  <circle class="grain" cx="850.6" cy="316.7" r="2.6" fill="#a3d6fa" style="--dx:-0.7px;--dy:-4.5px"/>
+  <circle class="grain" cx="853.4" cy="315.3" r="2.6" fill="#a3d6fa" style="--dx:-4.0px;--dy:-4.9px"/>
+  <circle class="grain" cx="856.7" cy="315.8" r="2.6" fill="#a3d6fa" style="--dx:-1.2px;--dy:12.9px"/>
+  <circle class="grain" cx="860.5" cy="314.3" r="2.6" fill="#a3d6fa" style="--dx:10.6px;--dy:-15.2px"/>
+  <circle class="grain" cx="863.1" cy="316.3" r="2.6" fill="#a3d6fa" style="--dx:3.8px;--dy:1.1px"/>
+  <circle class="grain" cx="865.7" cy="316.8" r="2.6" fill="#a3d6fa" style="--dx:-2.0px;--dy:-17.3px"/>
+  <circle class="grain" cx="868.7" cy="319.8" r="2.6" fill="#a3d6fa" style="--dx:-3.1px;--dy:-6.9px"/>
+  <circle class="grain" cx="871.8" cy="323.2" r="2.6" fill="#a3d6fa" style="--dx:-3.0px;--dy:3.5px"/>
+  <circle class="grain" cx="874.8" cy="325.5" r="2.6" fill="#a3d6fa" style="--dx:-3.0px;--dy:-7.7px"/>
+  <text class="note" x="510" y="380">Refine a noisy state over successive steps.</text>
+  <rect x="25" y="402" width="910" height="57" rx="8" fill="url(#band)" stroke="#58506b"/>
+  <path d="M47 431l10-10 10 10-10 10z" fill="none" stroke="#d8c7f3" stroke-width="2"/>
+  <text class="label" x="83" y="439">New architecture class</text><text x="909" y="436" class="note" text-anchor="end">Independent research direction</text>
+</svg>

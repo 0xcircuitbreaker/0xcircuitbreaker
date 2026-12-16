@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="40" viewBox="0 0 188 40" role="img" aria-label="0xcircuitbreaker.com">
+  <rect x="1" y="2" width="186" height="36" rx="5" fill="#50ffac" stroke="#50ffac"/>
+  <path d="M162 24l8-8m-8 0h8v8" fill="none" stroke="#04110e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="85.5" y="24.5" text-anchor="middle" fill="#04110e" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">0xcircuitbreaker.com</text>
+</svg>

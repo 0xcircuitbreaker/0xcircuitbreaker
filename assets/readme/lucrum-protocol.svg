@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 325" font-family="monospace" width="1000" height="325" role="img" aria-label="Tribunus governance connects Emporium exchange, Creditum lending and Fiscus managed pools.">
+  <defs>
+    <radialGradient id="halo">
+      <stop stop-color="#50ffac" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#50ffac" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#50ffac" opacity=".09"/>
+    </pattern>
+    </defs>
+  <style>
+    @keyframes move1480x8{0%{stroke-dashoffset:16;opacity:0}2.22%,16.28%{opacity:1}18.5%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes light1700x8{0%,21.25% ,100%{opacity:0}3.1875%,14.45%{opacity:1}}
+    @keyframes light1000x8{0%,12.5% ,100%{opacity:0}1.875%,8.5%{opacity:1}}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="100%" height="100%" fill="#04110e"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  <circle cx="790" cy="160" r="390" opacity=".3" fill="url(#halo)"/>
+  <text x="34" y="46" font-size="25" text-anchor="start" fill="#e6fff6">Lucrum Finance</text>
+  <text x="966" y="44" font-size="16" text-anchor="end" fill="#50ffac">04  /  PROTOCOL IN DEVELOPMENT</text>
+  <path d="M34 71H966" fill="none" stroke="#29483e" stroke-width="1" stroke-linecap="round"/>
+  <path d="M500 164V190H175V220" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:move1480x8 8s linear -8.000s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M500 164V190H175V220" fill="none" stroke="#c4ff72" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <rect x="46.0" y="220" width="258" height="72" rx="8" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g opacity="0" style="animation:light1700x8 8s linear -6.640s infinite">
+    <rect x="46.0" y="220" width="258" height="72" rx="8" fill="none" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="175" y="252" font-size="21" text-anchor="middle" fill="#50ffac">Emporium</text>
+  <text x="175" y="276" font-size="16" text-anchor="middle" fill="#a2bfb3">Exchange</text>
+  <path d="M500 164V220" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:move1480x8 8s linear -5.450s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M500 164V220" fill="none" stroke="#c4ff72" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <rect x="371.0" y="220" width="258" height="72" rx="8" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g opacity="0" style="animation:light1700x8 8s linear -4.090s infinite">
+    <rect x="371.0" y="220" width="258" height="72" rx="8" fill="none" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="500" y="252" font-size="21" text-anchor="middle" fill="#50ffac">Creditum</text>
+  <text x="500" y="276" font-size="16" text-anchor="middle" fill="#a2bfb3">Lending</text>
+  <path d="M500 164V190H825V220" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:move1480x8 8s linear -2.900s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M500 164V190H825V220" fill="none" stroke="#c4ff72" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <rect x="696.0" y="220" width="258" height="72" rx="8" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g opacity="0" style="animation:light1700x8 8s linear -1.540s infinite">
+    <rect x="696.0" y="220" width="258" height="72" rx="8" fill="none" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="825" y="252" font-size="21" text-anchor="middle" fill="#50ffac">Fiscus</text>
+  <text x="825" y="276" font-size="16" text-anchor="middle" fill="#a2bfb3">Managed pools</text>
+  <rect x="364.0" y="92" width="272" height="72" rx="8" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g opacity="0" style="animation:light1700x8 8s linear -8.000s infinite">
+    <rect x="364.0" y="92" width="272" height="72" rx="8" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="500" y="124" font-size="21" text-anchor="middle" fill="#c4ff72">Tribunus</text>
+  <text x="500" y="148" font-size="16" text-anchor="middle" fill="#a2bfb3">Governance</text>
+  <g opacity="0" style="animation:light1000x8 8s linear -5.450s infinite">
+    <rect x="364" y="92" width="272" height="72" rx="8" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <g opacity="0" style="animation:light1000x8 8s linear -2.900s infinite">
+    <rect x="364" y="92" width="272" height="72" rx="8" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="39" y="139" font-size="17" text-anchor="start" fill="#a2bfb3">Protocol modules</text>
+  <text x="961" y="139" font-size="17" text-anchor="end" fill="#a2bfb3">Governance scope</text>
+</svg>

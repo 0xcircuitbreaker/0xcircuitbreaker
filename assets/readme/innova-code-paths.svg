@@ -1,39 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" aria-labelledby="title desc">
-  <title id="title">Innova — inside two protocol tests</title>
-  <desc id="desc">Independent research views. A moving aperture highlights FCMP output and tree-root inputs. On the right, two of three test keys send pulses toward an IDAG bootstrap checkpoint.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" font-family="monospace" width="1000" height="510" role="img" aria-label="FCMP++ membership verification, a two-of-three IDAG bootstrap test, and encrypted Nyx messages between endpoints.">
   <defs>
-    <radialGradient id="field"><stop stop-color="#172821"/><stop offset="1" stop-color="#091410"/></radialGradient>
-    <pattern id="points" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#355046"/></pattern>
-  </defs>
+    <radialGradient id="halo">
+      <stop stop-color="#50ffac" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#50ffac" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#50ffac" opacity=".09"/>
+    </pattern>
+    </defs>
   <style>
-    text{font-family:monospace;fill:#dcebe3}.label{font-size:17px;font-weight:bold}.small{font-size:14px;fill:#afc7ba}
-    .aperture{transform-origin:148px 191px;animation:turn 10s linear infinite}
-    .vote{stroke:#ffcc8a;stroke-width:4;stroke-linecap:round;stroke-dasharray:8 110;animation:first 5s ease-in-out infinite}
-    .second{animation-name:second}.seal{animation:seal 5s ease-in-out infinite;transform-origin:775px 191px}
-    @keyframes turn{to{transform:rotate(360deg)}}
-    @keyframes first{0%,8%{stroke-dashoffset:9;opacity:0}12%{opacity:1}38%{stroke-dashoffset:-100;opacity:1}39%,100%{stroke-dashoffset:-100;opacity:0}}
-    @keyframes second{0%,26%{stroke-dashoffset:9;opacity:0}30%{opacity:1}56%{stroke-dashoffset:-100;opacity:1}57%,100%{stroke-dashoffset:-100;opacity:0}}
-    @keyframes seal{0%,56%{opacity:0;transform:scale(.88)}62%{opacity:1;transform:scale(1)}83%{opacity:.8;transform:scale(1.08)}100%{opacity:0;transform:scale(1.14)}}
-    @media(prefers-reduced-motion:reduce){.aperture,.vote,.seal{animation:none}.seal{opacity:.6}}
+    @keyframes move800x8{0%{stroke-dashoffset:16;opacity:0}1.2%,8.8%{opacity:1}10.0%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes light1280x8{0%,16.0% ,100%{opacity:0}2.4%,10.88%{opacity:1}}
+    @keyframes move1200x8{0%{stroke-dashoffset:16;opacity:0}1.8%,13.2%{opacity:1}15.0%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes light800x8{0%,10.0% ,100%{opacity:0}1.5%,6.8%{opacity:1}}
+    @keyframes move1000x8{0%{stroke-dashoffset:16;opacity:0}1.5%,11.0%{opacity:1}12.5%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes move960x8{0%{stroke-dashoffset:16;opacity:0}1.44%,10.56%{opacity:1}12.0%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes move2600x8{0%{stroke-dashoffset:16;opacity:0}3.9%,28.6%{opacity:1}32.5%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes light720x8{0%,9.0% ,100%{opacity:0}1.35%,6.12%{opacity:1}}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <rect width="960" height="332" rx="14" fill="url(#field)"/><rect width="960" height="332" rx="14" fill="url(#points)"/>
-  <text x="32" y="46" font-size="27" font-weight="bold">Innova protocol tests</text>
-  <path d="M32 65H928M480 85V301" stroke="#456052"/>
-  <text x="32" y="102" class="label">Shielded wallet</text><text x="507" y="102" class="label">IDAG finality bootstrap</text>
-  <g fill="none" stroke="#498e72"><circle cx="148" cy="191" r="64"/><circle cx="148" cy="191" r="50" stroke-dasharray="2 6"/>
-    <circle class="aperture" cx="148" cy="191" r="59" stroke="#7df3ba" stroke-width="5" stroke-dasharray="68 117"/>
-    <path d="M122 178h22l11 8h24m-57 17h22l11-8h24" stroke="#b9e9d1" stroke-width="3"/>
-    <path d="M205 165h32l12-12h18m-62 65h32l12 12h18"/>
+  <rect width="100%" height="100%" fill="#04110e"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  <circle cx="790" cy="160" r="390" opacity=".3" fill="url(#halo)"/>
+  <text x="34" y="46" font-size="25" text-anchor="start" fill="#e6fff6">Innova</text>
+  <text x="966" y="44" font-size="16" text-anchor="end" fill="#50ffac">03  /  v5.2.0.4  ·  DESIGN &amp; TESTS</text>
+  <path d="M34 71H966" fill="none" stroke="#29483e" stroke-width="1" stroke-linecap="round"/>
+  <text x="35" y="144" font-size="21" text-anchor="start" fill="#50ffac">FCMP++ privacy</text>
+  <text x="35" y="173" font-size="17" text-anchor="start" fill="#a2bfb3">Membership proof</text>
+  <path d="M35 218H965" fill="none" stroke="#29483e" stroke-width="1" stroke-linecap="round"/>
+  <text x="35" y="283" font-size="21" text-anchor="start" fill="#50ffac">IDAG bootstrap</text>
+  <text x="35" y="312" font-size="17" text-anchor="start" fill="#a2bfb3">2 of 3 test keys</text>
+  <path d="M35 357H965" fill="none" stroke="#29483e" stroke-width="1" stroke-linecap="round"/>
+  <text x="35" y="422" font-size="21" text-anchor="start" fill="#50ffac">Nyx messaging</text>
+  <text x="35" y="451" font-size="17" text-anchor="start" fill="#a2bfb3">Encrypted session</text>
+  <circle cx="327" cy="119" r="6" fill="#50ffac"/>
+  <path d="M336 119L470 150" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:move800x8 8s linear -8.000s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M336 119L470 150" fill="none" stroke="#50ffac" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <text x="275" y="158" class="small">Output</text><text x="275" y="235" class="small">Tree root</text>
-  <g fill="none" stroke="#9f815a" stroke-width="2">
-    <path d="M590 150L751 191M590 192H751"/><path d="M590 234L751 191" stroke-dasharray="3 6" stroke="#617365"/>
-    <path class="vote" pathLength="100" d="M590 150L751 191"/><path class="vote second" pathLength="100" d="M590 192H751"/>
+  <circle cx="327" cy="150" r="6" fill="#50ffac"/>
+  <path d="M336 150L470 150" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:move800x8 8s linear -7.620s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M336 150L470 150" fill="none" stroke="#50ffac" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <g class="small"><text x="507" y="155">Key 1</text><text x="507" y="197">Key 2</text><text x="507" y="239">Key 3</text></g>
-  <g fill="#ffc275"><circle cx="585" cy="150" r="5"/><circle cx="585" cy="192" r="5"/></g><circle cx="585" cy="234" r="5" fill="#091410" stroke="#7b9386"/>
-  <path d="M775 160l27 15v32l-27 15-27-15v-32z" fill="#322b20" stroke="#ffc275" stroke-width="2"/>
-  <path class="seal" d="M775 152l34 19v40l-34 19-34-19v-40z" fill="none" stroke="#ffdc99" stroke-width="2"/>
-  <text x="775" y="196" text-anchor="middle" font-size="15">2/3</text><text x="811" y="196" class="small">quorum</text>
-  <text x="32" y="293" class="small">FCMP proof input decoding</text><text x="507" y="293" class="small">Two-of-three test-key scenario</text>
+  <circle cx="327" cy="181" r="6" fill="#50ffac"/>
+  <path d="M336 181L470 150" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:move800x8 8s linear -7.240s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M336 181L470 150" fill="none" stroke="#50ffac" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <rect x="470.0" y="127" width="160" height="46" rx="8" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g opacity="0" style="animation:light1280x8 8s linear -6.650s infinite">
+    <rect x="470.0" y="127" width="160" height="46" rx="8" fill="none" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="550" y="156" font-size="18" text-anchor="middle" fill="#50ffac">Pool</text>
+  <path d="M630 150H750" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:move1200x8 8s linear -6.000s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M630 150H750" fill="none" stroke="#c4ff72" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <rect x="750.0" y="127" width="188" height="46" rx="8" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g opacity="0" style="animation:light1280x8 8s linear -4.900s infinite">
+    <rect x="750.0" y="127" width="188" height="46" rx="8" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="844" y="156" font-size="18" text-anchor="middle" fill="#c4ff72">Verify proof</text>
+  <text x="322" y="258" font-size="16" text-anchor="middle" fill="#a2bfb3">K1</text>
+  <circle cx="354" cy="253" r="5" fill="#386454"/>
+  <path d="M354 253L510 289" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:light800x8 8s linear -6.450s infinite">
+    <circle cx="354" cy="253" r="11" fill="#50ffac" opacity=".22"/>
+    <circle cx="354" cy="253" r="6" fill="#50ffac"/>
+  </g>
+  <g opacity="0" style="animation:move1000x8 8s linear -6.400s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M354 253L510 289" fill="none" stroke="#50ffac" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="322" y="294" font-size="16" text-anchor="middle" fill="#a2bfb3">K2</text>
+  <circle cx="354" cy="289" r="5" fill="#386454"/>
+  <path d="M354 289L510 289" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:light800x8 8s linear -5.650s infinite">
+    <circle cx="354" cy="289" r="11" fill="#50ffac" opacity=".22"/>
+    <circle cx="354" cy="289" r="6" fill="#50ffac"/>
+  </g>
+  <g opacity="0" style="animation:move1000x8 8s linear -5.600s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M354 289L510 289" fill="none" stroke="#50ffac" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="322" y="330" font-size="16" text-anchor="middle" fill="#a2bfb3">K3</text>
+  <circle cx="354" cy="325" r="5" fill="#386454"/>
+  <path d="M354 325L510 289" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <rect x="510.0" y="266" width="156" height="46" rx="8" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g opacity="0" style="animation:light1280x8 8s linear -4.680s infinite">
+    <rect x="510.0" y="266" width="156" height="46" rx="8" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="588" y="295" font-size="18" text-anchor="middle" fill="#c4ff72">Quorum</text>
+  <path d="M666 289H754" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:move960x8 8s linear -4.000s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M666 289H754" fill="none" stroke="#c4ff72" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <rect x="754.0" y="266" width="184" height="46" rx="8" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g opacity="0" style="animation:light1280x8 8s linear -3.100s infinite">
+    <rect x="754.0" y="266" width="184" height="46" rx="8" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="846" y="295" font-size="18" text-anchor="middle" fill="#c4ff72">Test relay</text>
+  <rect x="293.0" y="405" width="140" height="46" rx="8" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g opacity="0" style="animation:light1280x8 8s linear -5.500s infinite">
+    <rect x="293.0" y="405" width="140" height="46" rx="8" fill="none" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="363" y="434" font-size="18" text-anchor="middle" fill="#50ffac">Sender</text>
+  <path d="M433 428H797" fill="none" stroke="#386454" stroke-width="2" stroke-linecap="round"/>
+  <g opacity="0" style="animation:move2600x8 8s linear -4.760s infinite">
+    <path pathLength="100" stroke-dasharray="16 116" d="M433 428H797" fill="none" stroke="#c4ff72" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <rect x="797.0" y="405" width="162" height="46" rx="8" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g opacity="0" style="animation:light1280x8 8s linear -2.200s infinite">
+    <rect x="797.0" y="405" width="162" height="46" rx="8" fill="none" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="878" y="434" font-size="18" text-anchor="middle" fill="#50ffac">Recipient</text>
+  <rect x="455" y="411" width="30" height="34" rx="5" fill="#04110e" stroke="#386454" stroke-width="1.5"/>
+  <text x="470" y="434" font-size="18" text-anchor="middle" fill="#a2bfb3">×</text>
+  <g opacity="0" style="animation:light720x8 8s linear -4.540s infinite">
+    <rect x="455" y="411" width="30" height="34" rx="5" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <rect x="503" y="411" width="30" height="34" rx="5" fill="#04110e" stroke="#386454" stroke-width="1.5"/>
+  <text x="518" y="434" font-size="18" text-anchor="middle" fill="#a2bfb3">×</text>
+  <g opacity="0" style="animation:light720x8 8s linear -4.225s infinite">
+    <rect x="503" y="411" width="30" height="34" rx="5" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <rect x="551" y="411" width="30" height="34" rx="5" fill="#04110e" stroke="#386454" stroke-width="1.5"/>
+  <text x="566" y="434" font-size="18" text-anchor="middle" fill="#a2bfb3">×</text>
+  <g opacity="0" style="animation:light720x8 8s linear -3.910s infinite">
+    <rect x="551" y="411" width="30" height="34" rx="5" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <rect x="599" y="411" width="30" height="34" rx="5" fill="#04110e" stroke="#386454" stroke-width="1.5"/>
+  <text x="614" y="434" font-size="18" text-anchor="middle" fill="#a2bfb3">×</text>
+  <g opacity="0" style="animation:light720x8 8s linear -3.595s infinite">
+    <rect x="599" y="411" width="30" height="34" rx="5" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <rect x="647" y="411" width="30" height="34" rx="5" fill="#04110e" stroke="#386454" stroke-width="1.5"/>
+  <text x="662" y="434" font-size="18" text-anchor="middle" fill="#a2bfb3">×</text>
+  <g opacity="0" style="animation:light720x8 8s linear -3.280s infinite">
+    <rect x="647" y="411" width="30" height="34" rx="5" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <rect x="695" y="411" width="30" height="34" rx="5" fill="#04110e" stroke="#386454" stroke-width="1.5"/>
+  <text x="710" y="434" font-size="18" text-anchor="middle" fill="#a2bfb3">×</text>
+  <g opacity="0" style="animation:light720x8 8s linear -2.965s infinite">
+    <rect x="695" y="411" width="30" height="34" rx="5" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <rect x="743" y="411" width="30" height="34" rx="5" fill="#04110e" stroke="#386454" stroke-width="1.5"/>
+  <text x="758" y="434" font-size="18" text-anchor="middle" fill="#a2bfb3">×</text>
+  <g opacity="0" style="animation:light720x8 8s linear -2.650s infinite">
+    <rect x="743" y="411" width="30" height="34" rx="5" fill="none" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
 </svg>

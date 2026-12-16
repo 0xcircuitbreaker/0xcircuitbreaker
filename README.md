@@ -1,17 +1,17 @@
 <a name="profile"></a>
 <div align="center">
-  <a href="https://0xcircuitbreaker.com/"><img src="./assets/readme/profile-hero-ghost-mesh.svg" width="100%" alt="0xcircuitbreaker — George Sarris, Founder and Lead Engineer" /></a>
+  <a href="https://0xcircuitbreaker.com/"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/profile-hero-ghost-mesh.svg" /><img src="./assets/readme/profile-hero-ghost-mesh.svg" width="100%" alt="0xcircuitbreaker — George Sarris, Founder and Lead Engineer" /></picture></a>
   <p>
     <a href="https://0xcircuitbreaker.com/"><img src="./assets/readme/nav/portfolio.svg" width="188" height="40" alt="0xcircuitbreaker.com" /></a>
     <a href="https://daedalusdevelopmentgroup.com/"><img src="./assets/readme/nav/daedalus.svg" width="251" height="40" alt="Daedalus Development Group" /></a>
   </p>
   <p>Autonomous AI infrastructure, high-performance DeFi and privacy-first blockchain protocols.</p>
   <p>
-    <a href="#opentine"><img src="./assets/readme/nav/opentine.svg" width="121" height="36" alt="01 OpenTine" /></a>
-    <a href="#priscus-research"><img src="./assets/readme/nav/priscus-research.svg" width="171" height="36" alt="02 Priscus Research" /></a>
-    <a href="#innova"><img src="./assets/readme/nav/innova.svg" width="104" height="36" alt="03 Innova" /></a>
-    <a href="#lucrum-finance"><img src="./assets/readme/nav/lucrum-finance.svg" width="161" height="36" alt="04 Lucrum Finance" /></a>
-    <a href="#project-lavalamp"><img src="./assets/readme/nav/project-lavalamp.svg" width="121" height="36" alt="05 Lavalamp" /></a>
+    <a href="#opentine"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/nav/opentine.svg" /><img src="./assets/readme/nav/opentine.svg" alt="01 OpenTine" /></picture></a>
+    <a href="#priscus-research"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/nav/priscus-research.svg" /><img src="./assets/readme/nav/priscus-research.svg" alt="02 Priscus Research" /></picture></a>
+    <a href="#innova"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/nav/innova.svg" /><img src="./assets/readme/nav/innova.svg" alt="03 Innova" /></picture></a>
+    <a href="#lucrum-finance"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/nav/lucrum-finance.svg" /><img src="./assets/readme/nav/lucrum-finance.svg" alt="04 Lucrum Finance" /></picture></a>
+    <a href="#project-lavalamp"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/nav/project-lavalamp.svg" /><img src="./assets/readme/nav/project-lavalamp.svg" alt="05 Lavalamp" /></picture></a>
   </p>
 </div>
 
@@ -21,7 +21,7 @@ I’m George Sarris, founder of [Daedalus Development Group](https://daedalusdev
 
 **Git for AI agent runs.** OpenTine records execution as a content-addressed graph. You can revisit a decision, try a different tool call and compare the two histories without losing the original.
 
-<img src="./assets/readme/opentine-run-tree.svg" width="100%" alt="A recorded run branches at step 2. A harness continues the fork with a new query. The two answers and example costs are compared." />
+<a href="./assets/readme/opentine-run-tree.svg"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/opentine-run-tree.svg" /><img src="./assets/readme/opentine-run-tree.svg" width="100%" alt="A recorded run branches at step 2. A harness continues the fork with a new query. The two answers and example costs are compared." /></picture></a>
 
 *Illustrative run and costs. A plain fork copies recorded steps. Continuing with a new query requires a harness and a prompt.*
 
@@ -44,7 +44,7 @@ tine diff result.tine fork.tine
 
 At Priscus, we study how language models allocate computation. Alongside dense models and sparse expert routing, we investigate looped architectures that reuse a block across passes and diffusion architectures that refine a noisy state over successive steps. A separate line of research explores a new architecture class. Across these projects, we study long context and how models retain earlier capabilities during continued learning.
 
-<img src="./assets/readme/priscus-research.svg" width="100%" alt="Priscus research directions: dense, sparse expert, looped, diffusion, and a new architecture class" />
+<a href="./assets/readme/priscus-research.svg"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/priscus-research.svg" /><img src="./assets/readme/priscus-research.svg" width="100%" alt="Priscus research directions: dense, sparse expert, looped, diffusion, and a new architecture class" /></picture></a>
 
 In my local inference work, I measure how much context each concurrent agent can keep, how much memory its KV cache consumes, and how throughput changes as more agents share a GPU.
 
@@ -56,7 +56,7 @@ In my local inference work, I measure how much context each concurrent agent can
 
 Innova combines Tribus proof of work with proof of stake. The v5.2.0.4 codebase includes FCMP++ membership proofs, IDAG finality tests and encrypted Nyx messaging.
 
-<img src="./assets/readme/innova-code-paths.svg" width="100%" alt="FCMP++ membership verification, a two-of-three IDAG bootstrap test, and encrypted Nyx messages between endpoints." />
+<a href="./assets/readme/innova-code-paths.svg"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/innova-code-paths.svg" /><img src="./assets/readme/innova-code-paths.svg" width="100%" alt="FCMP++ membership verification, a two-of-three IDAG bootstrap test, and encrypted Nyx messages between endpoints." /></picture></a>
 
 *These diagrams describe code and test scenarios in v5.2.0.4. Mainnet activation follows a separate schedule.*
 
@@ -72,7 +72,7 @@ Innova combines Tribus proof of work with proof of stake. The v5.2.0.4 codebase 
 
 Lucrum brings exchange, lending and managed pools into one DeFi protocol suite. The design puts those modules under shared governance through Tribunus.
 
-<img src="./assets/readme/lucrum-protocol.svg" width="100%" alt="Tribunus governance connects Emporium exchange, Creditum lending and Fiscus managed pools." />
+<a href="./assets/readme/lucrum-protocol.svg"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/lucrum-protocol.svg" /><img src="./assets/readme/lucrum-protocol.svg" width="100%" alt="Tribunus governance connects Emporium exchange, Creditum lending and Fiscus managed pools." /></picture></a>
 
 [Explore Lucrum](https://lucrumprotocol.com/) · [Architecture history ↓](#solidus-network)
 
@@ -82,7 +82,7 @@ Lucrum brings exchange, lending and managed pools into one DeFi protocol suite. 
 
 Before Lucrum, Solidus explored a 16-chain network for perpetual futures. One Prime chain coordinated three regions in the proposal. Each region had four mining zones, one per hardware class.
 
-<img src="./assets/readme/solidus-network-topology.svg" width="100%" alt="Twelve proposed mining zones feed three regions and one Prime chain. A separate example shows ForumCore matching two orders." />
+<a href="./assets/readme/solidus-network-topology.svg"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/solidus-network-topology.svg" /><img src="./assets/readme/solidus-network-topology.svg" width="100%" alt="Twelve proposed mining zones feed three regions and one Prime chain. A separate example shows ForumCore matching two orders." /></picture></a>
 
 *The animation illustrates the proposed hierarchy and a matching example. It shows no live network activity or benchmark data.*
 
@@ -90,8 +90,8 @@ Before Lucrum, Solidus explored a 16-chain network for perpetual futures. One Pr
 
 Can FPGA-generated entropy help reduce timing leakage when two threads share resources on AMD Zen 5? Lavalamp explores that question with a hardware prototype and software running on the host.
 
-<img src="./assets/readme/lavalamp-architecture.svg" width="100%" alt="A simulated timing trace, an FPGA entropy source connected through host software, and two illustrative traces for comparison." />
+<a href="./assets/readme/lavalamp-architecture.svg"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/lavalamp-architecture.svg" /><img src="./assets/readme/lavalamp-architecture.svg" width="100%" alt="A simulated timing trace, an FPGA entropy source connected through host software, and two illustrative traces for comparison." /></picture></a>
 
 **What would count as evidence?** Compare leakage and workload overhead with and without the prototype, holding the CPU, firmware, operating system and workload constant. Independent tests would need to reproduce the results.
 
-<a href="#profile"><img src="./assets/readme/profile-footer-ghost-mesh.svg" width="100%" alt="0xcircuitbreaker · Back to top" /></a>
+<a href="#profile"><picture><source media="(max-width: 600px)" srcset="./assets/readme/mobile/profile-footer-ghost-mesh.svg" /><img src="./assets/readme/profile-footer-ghost-mesh.svg" width="100%" alt="0xcircuitbreaker · Back to top" /></picture></a>

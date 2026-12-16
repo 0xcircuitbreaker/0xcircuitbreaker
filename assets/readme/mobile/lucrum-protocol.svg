@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 267" width="360" height="267" font-family="monospace" role="img" aria-label="Tribunus governance connects Emporium exchange, Creditum lending and Fiscus managed pools.">
+  <defs>
+    <pattern id="mesh" width="28" height="16" patternUnits="userSpaceOnUse">
+      <path d="M7 0H21L28 8 21 16H7L0 8Z" stroke="#50ffac" stroke-opacity=".055" fill="none"/>
+    </pattern>
+  </defs>
+  <style>
+    .run{opacity:0;animation:flowM 6s linear infinite}.lit{opacity:0;animation:litM 6s ease-in-out infinite}@keyframes flowM{0%{stroke-dashoffset:18;opacity:0}2%,12%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes litM{0%,30%,100%{opacity:0}5%,17%{opacity:1}}
+    .waveM{animation:waveM 9s linear infinite}@keyframes waveM{to{transform:translateX(-320px)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="100%" height="100%" fill="#04110e"/>
+  <rect width="100%" height="100%" fill="url(#mesh)"/>
+  <rect x="35.0" y="19" width="290" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-6s">
+    <rect x="35.0" y="19" width="290" height="38" rx="6" fill="#0b211b" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="180" y="44" text-anchor="middle" fill="#c4ff72" font-size="16">Tribunus · Governance</text>
+  <path d="M54 57V109H83" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M54 57V109H83" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-6s"/>
+  <rect x="83.0" y="90" width="256" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-5.24s">
+    <rect x="83.0" y="90" width="256" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="211" y="115" text-anchor="middle" fill="#50ffac" font-size="16">Emporium · Exchange</text>
+  <path d="M54 57V169H83" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M54 57V169H83" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-4s"/>
+  <rect x="83.0" y="150" width="256" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-3.24s">
+    <rect x="83.0" y="150" width="256" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="211" y="175" text-anchor="middle" fill="#50ffac" font-size="16">Creditum · Lending</text>
+  <path d="M54 57V229H83" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M54 57V229H83" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-2s"/>
+  <rect x="83.0" y="210" width="256" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-1.2400000000000002s">
+    <rect x="83.0" y="210" width="256" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="211" y="235" text-anchor="middle" fill="#50ffac" font-size="16">Fiscus · Managed pools</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 319" width="360" height="319" font-family="monospace" role="img" aria-label="A recorded run branches at step 2. A harness continues the fork with a new query. The two answers and example costs are compared.">
+  <defs>
+    <pattern id="mesh" width="28" height="16" patternUnits="userSpaceOnUse">
+      <path d="M7 0H21L28 8 21 16H7L0 8Z" stroke="#50ffac" stroke-opacity=".055" fill="none"/>
+    </pattern>
+  </defs>
+  <style>
+    .run{opacity:0;animation:flowM 6s linear infinite}.lit{opacity:0;animation:litM 6s ease-in-out infinite}@keyframes flowM{0%{stroke-dashoffset:18;opacity:0}2%,12%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes litM{0%,30%,100%{opacity:0}5%,17%{opacity:1}}
+    .waveM{animation:waveM 9s linear infinite}@keyframes waveM{to{transform:translateX(-320px)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="100%" height="100%" fill="#04110e"/>
+  <rect width="100%" height="100%" fill="url(#mesh)"/>
+  <text x="16" y="30" text-anchor="start" fill="#50ffac" font-size="16">01  RECORDED RUN</text>
+  <rect x="16.0" y="51" width="88" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-6.0s">
+    <rect x="16.0" y="51" width="88" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="60" y="76" text-anchor="middle" fill="#50ffac" font-size="16">Plan</text>
+  <path d="M104 70H136" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M104 70H136" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-6.0s"/>
+  <rect x="136.0" y="51" width="88" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-5.28s">
+    <rect x="136.0" y="51" width="88" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="180" y="76" text-anchor="middle" fill="#50ffac" font-size="16">Search</text>
+  <path d="M224 70H256" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M224 70H256" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.28s"/>
+  <rect x="256.0" y="51" width="88" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-4.5600000000000005s">
+    <rect x="256.0" y="51" width="88" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="300" y="76" text-anchor="middle" fill="#50ffac" font-size="16">Answer</text>
+  <path d="M300 89V113" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M300 89V113" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-4.4s"/>
+  <rect x="250.5" y="113" width="99" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-3.85s">
+    <rect x="250.5" y="113" width="99" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="300" y="138" text-anchor="middle" fill="#50ffac" font-size="16">Verify</text>
+  <path d="M180 89V168H68V191" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M180 89V168H68V191" stroke="#c4ff72" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-3.45s"/>
+  <text x="18" y="133" text-anchor="start" fill="#c4ff72" font-size="16">Fork at step 2</text>
+  <rect x="10.0" y="191" width="116" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-2.7s">
+    <rect x="10.0" y="191" width="116" height="38" rx="6" fill="#0b211b" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="68" y="216" text-anchor="middle" fill="#c4ff72" font-size="16">New search</text>
+  <path d="M126 210H234" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M126 210H234" stroke="#c4ff72" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-2.15s"/>
+  <rect x="234.0" y="191" width="108" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-1.4000000000000004s">
+    <rect x="234.0" y="191" width="108" height="38" rx="6" fill="#0b211b" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="288" y="216" text-anchor="middle" fill="#c4ff72" font-size="16">Answer</text>
+  <text x="180" y="264" text-anchor="middle" fill="#a2bfb3" font-size="16">Illustrative cost comparison</text>
+  <text x="92" y="298" text-anchor="middle" fill="#50ffac" font-size="18">Run $0.042</text>
+  <text x="265" y="298" text-anchor="middle" fill="#c4ff72" font-size="18">Fork $0.031</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 473" width="360" height="473" font-family="monospace" role="img" aria-label="Twelve proposed mining zones feed three regions and one Prime chain. A separate example shows ForumCore matching two orders.">
+  <defs>
+    <pattern id="mesh" width="28" height="16" patternUnits="userSpaceOnUse">
+      <path d="M7 0H21L28 8 21 16H7L0 8Z" stroke="#50ffac" stroke-opacity=".055" fill="none"/>
+    </pattern>
+  </defs>
+  <style>
+    .run{opacity:0;animation:flowM 6s linear infinite}.lit{opacity:0;animation:litM 6s ease-in-out infinite}@keyframes flowM{0%{stroke-dashoffset:18;opacity:0}2%,12%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes litM{0%,30%,100%{opacity:0}5%,17%{opacity:1}}
+    .waveM{animation:waveM 9s linear infinite}@keyframes waveM{to{transform:translateX(-320px)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="100%" height="100%" fill="#04110e"/>
+  <rect width="100%" height="100%" fill="url(#mesh)"/>
+  <rect x="90.0" y="17" width="180" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-3.1s">
+    <rect x="90.0" y="17" width="180" height="38" rx="6" fill="#0b211b" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="180" y="42" text-anchor="middle" fill="#c4ff72" font-size="16">Prime chain</text>
+  <path d="M66 112V83H180V55" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M66 112V83H180V55" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-4.4s"/>
+  <rect x="14.0" y="112" width="104" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-4.65s">
+    <rect x="14.0" y="112" width="104" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="66" y="137" text-anchor="middle" fill="#50ffac" font-size="16">Region 1</text>
+  <path d="M30 200L66 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M30 200L66 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-6.0s"/>
+  <circle cx="30" cy="200" r="6" fill="#50ffac"/>
+  <path d="M54 200L66 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M54 200L66 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.8s"/>
+  <circle cx="54" cy="200" r="6" fill="#50ffac"/>
+  <path d="M78 200L66 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M78 200L66 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.6s"/>
+  <circle cx="78" cy="200" r="6" fill="#50ffac"/>
+  <path d="M102 200L66 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M102 200L66 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.4s"/>
+  <circle cx="102" cy="200" r="6" fill="#50ffac"/>
+  <path d="M180 112V55" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M180 112V55" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-4.1s"/>
+  <rect x="128.0" y="112" width="104" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-4.35s">
+    <rect x="128.0" y="112" width="104" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="180" y="137" text-anchor="middle" fill="#50ffac" font-size="16">Region 2</text>
+  <path d="M144 200L180 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M144 200L180 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.7s"/>
+  <circle cx="144" cy="200" r="6" fill="#50ffac"/>
+  <path d="M168 200L180 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M168 200L180 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.5s"/>
+  <circle cx="168" cy="200" r="6" fill="#50ffac"/>
+  <path d="M192 200L180 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M192 200L180 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.3s"/>
+  <circle cx="192" cy="200" r="6" fill="#50ffac"/>
+  <path d="M216 200L180 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M216 200L180 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.1s"/>
+  <circle cx="216" cy="200" r="6" fill="#50ffac"/>
+  <path d="M294 112V83H180V55" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M294 112V83H180V55" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-3.8s"/>
+  <rect x="242.0" y="112" width="104" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-4.05s">
+    <rect x="242.0" y="112" width="104" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="294" y="137" text-anchor="middle" fill="#50ffac" font-size="16">Region 3</text>
+  <path d="M258 200L294 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M258 200L294 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.4s"/>
+  <circle cx="258" cy="200" r="6" fill="#50ffac"/>
+  <path d="M282 200L294 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M282 200L294 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.2s"/>
+  <circle cx="282" cy="200" r="6" fill="#50ffac"/>
+  <path d="M306 200L294 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M306 200L294 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-5.0s"/>
+  <circle cx="306" cy="200" r="6" fill="#50ffac"/>
+  <path d="M330 200L294 150" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M330 200L294 150" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-4.8s"/>
+  <circle cx="330" cy="200" r="6" fill="#50ffac"/>
+  <text x="180" y="238" text-anchor="middle" fill="#e6fff6" font-size="18">4 mining zones per region</text>
+  <text x="180" y="265" text-anchor="middle" fill="#a2bfb3" font-size="16">ASIC · GPU · CPU · Mobile</text>
+  <text x="180" y="311" text-anchor="middle" fill="#c4ff72" font-size="17">ForumCore  /  Proposed</text>
+  <rect x="13.0" y="344" width="88" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-2.5s">
+    <rect x="13.0" y="344" width="88" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="57" y="369" text-anchor="middle" fill="#50ffac" font-size="16">Bid</text>
+  <rect x="259.0" y="344" width="88" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-2.5s">
+    <rect x="259.0" y="344" width="88" height="38" rx="6" fill="#0b211b" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="303" y="369" text-anchor="middle" fill="#c4ff72" font-size="16">Ask</text>
+  <path d="M101 363H120" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M101 363H120" stroke="#50ffac" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-2.15s"/>
+  <path d="M259 363H240" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M259 363H240" stroke="#c4ff72" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-2.15s"/>
+  <rect x="120.0" y="344" width="120" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-1.58s">
+    <rect x="120.0" y="344" width="120" height="38" rx="6" fill="#0b211b" stroke="#50ffac" stroke-width="1.5"/>
+  </g>
+  <text x="180" y="369" text-anchor="middle" fill="#50ffac" font-size="16">Order book</text>
+  <path d="M180 382V412" stroke="#386454" fill="none" stroke-width="2"/>
+  <path d="M180 382V412" stroke="#c4ff72" fill="none" pathLength="100" stroke-dasharray="18 125" stroke-linecap="round" stroke-width="4" class="run" style="animation-delay:-1.2999999999999998s"/>
+  <rect x="127.0" y="412" width="106" height="38" rx="6" fill="#0b211b" stroke="#386454" stroke-width="1.5"/>
+  <g class="lit" style="animation-delay:-0.5999999999999996s">
+    <rect x="127.0" y="412" width="106" height="38" rx="6" fill="#0b211b" stroke="#c4ff72" stroke-width="1.5"/>
+  </g>
+  <text x="180" y="437" text-anchor="middle" fill="#c4ff72" font-size="16">Match</text>
+</svg>
